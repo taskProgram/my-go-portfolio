@@ -1,0 +1,2388 @@
+2025/12/14 20:12:07 main.go:16: test
+2025/12/14 20:36:20 main.go:16: test
+2025/12/14 20:37:29 main.go:16: test
+2025/12/15 03:09:22 server.go:3679: http: panic serving 127.0.0.1:50283: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 9 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109f4fbe0?, 0xc0000a7e90?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109fb5970, 0xc0000fe2d0}, {0x0, 0x0}, {0xc0000fbaa8?, 0x72?, 0xc0000fbad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109fb5970?, 0xc0000fe2d0?}, 0xc0000fbb30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a2b3a00?, {0x109fb5970?, 0xc0000fe2d0?}, 0x109be2816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x1099abb39?, {0x109fb5970, 0xc0000fe2d0}, 0xc0000dc500)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000042500?}, {0x109fb5970?, 0xc0000fe2d0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc0000ec2d0, {0x109fb5fd0, 0xc0000a78f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:09:23 server.go:3679: http: panic serving 127.0.0.1:50284: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 18 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109f4fbe0?, 0xc0001a83c0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109fb5970, 0xc0000fe5a0}, {0x0, 0x0}, {0xc000070aa8?, 0x72?, 0xc000070ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109fb5970?, 0xc0000fe5a0?}, 0xc000070b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a2b3a00?, {0x109fb5970?, 0xc0000fe5a0?}, 0x109be2816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x1099abb39?, {0x109fb5970, 0xc0000fe5a0}, 0xc00021a000)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000214000?}, {0x109fb5970?, 0xc0000fe5a0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc000208000, {0x109fb5fd0, 0xc0000a78f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:09:23 server.go:3679: http: panic serving 127.0.0.1:50285: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 12 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109f4fbe0?, 0xc0001a8930?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109fb5970, 0xc0000fe870}, {0x0, 0x0}, {0xc000070aa8?, 0x72?, 0xc000070ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109fb5970?, 0xc0000fe870?}, 0xc000070b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a2b3a00?, {0x109fb5970?, 0xc0000fe870?}, 0x109be2816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x1099abb39?, {0x109fb5970, 0xc0000fe870}, 0xc0000dc640)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000042980?}, {0x109fb5970?, 0xc0000fe870?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc0000ec510, {0x109fb5fd0, 0xc0000a78f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:09:26 server.go:3679: http: panic serving 127.0.0.1:50286: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 19 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109f4fbe0?, 0xc00011a450?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109fb5970, 0xc0001180f0}, {0x0, 0x0}, {0xc000071aa8?, 0x72?, 0xc000071ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109fb5970?, 0xc0001180f0?}, 0xc000071b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a2b3a00?, {0x109fb5970?, 0xc0001180f0?}, 0x109be2816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x1099abb39?, {0x109fb5970, 0xc0001180f0}, 0xc00021a140)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc0002140c0?}, {0x109fb5970?, 0xc0001180f0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc000208090, {0x109fb5fd0, 0xc0000a78f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:09:26 server.go:3679: http: panic serving 127.0.0.1:50287: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 50 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109f4fbe0?, 0xc000284510?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109fb5970, 0xc0002ac0f0}, {0x0, 0x0}, {0xc00029aaa8?, 0x72?, 0xc00029aad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109fb5970?, 0xc0002ac0f0?}, 0xc00029ab30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a2b3a00?, {0x109fb5970?, 0xc0002ac0f0?}, 0x109be2816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x1099abb39?, {0x109fb5970, 0xc0002ac0f0}, 0xc0002aa000)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc0002a4000?}, {0x109fb5970?, 0xc0002ac0f0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc000288000, {0x109fb5fd0, 0xc0000a78f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:09:28 server.go:3679: http: panic serving 127.0.0.1:50288: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 35 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109f4fbe0?, 0xc0002849c0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109fb5970, 0xc0002ac3c0}, {0x0, 0x0}, {0xc000071aa8?, 0x72?, 0xc000071ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109fb5970?, 0xc0002ac3c0?}, 0xc000071b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a2b3a00?, {0x109fb5970?, 0xc0002ac3c0?}, 0x109be2816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x1099abb39?, {0x109fb5970, 0xc0002ac3c0}, 0xc00015e000)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc0001361c0?}, {0x109fb5970?, 0xc0002ac3c0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc000116090, {0x109fb5fd0, 0xc0000a78f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:09:28 server.go:3679: http: panic serving 127.0.0.1:50289: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 53 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109f4fbe0?, 0xc000284f30?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109fb5970, 0xc0002ac690}, {0x0, 0x0}, {0xc000071aa8?, 0x72?, 0xc000071ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109fb5970?, 0xc0002ac690?}, 0xc000071b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a2b3a00?, {0x109fb5970?, 0xc0002ac690?}, 0x109be2816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x1099abb39?, {0x109fb5970, 0xc0002ac690}, 0xc0002aa140)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc0002a4440?}, {0x109fb5970?, 0xc0002ac690?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc0002881b0, {0x109fb5fd0, 0xc0000a78f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:09:28 server.go:3679: http: panic serving 127.0.0.1:50290: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 20 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109f4fbe0?, 0xc000204630?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109fb5970, 0xc00021e0f0}, {0x0, 0x0}, {0xc000072aa8?, 0x72?, 0xc000072ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109fb5970?, 0xc00021e0f0?}, 0xc000072b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a2b3a00?, {0x109fb5970?, 0xc00021e0f0?}, 0x109be2816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x1099abb39?, {0x109fb5970, 0xc00021e0f0}, 0xc00021a280)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000214140?}, {0x109fb5970?, 0xc00021e0f0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc000208120, {0x109fb5fd0, 0xc0000a78f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:09:28 server.go:3679: http: panic serving 127.0.0.1:50291: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 55 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109f4fbe0?, 0xc000285440?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109fb5970, 0xc0002ac960}, {0x0, 0x0}, {0xc000071aa8?, 0x72?, 0xc000071ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109fb5970?, 0xc0002ac960?}, 0xc000071b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a2b3a00?, {0x109fb5970?, 0xc0002ac960?}, 0x109be2816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x1099abb39?, {0x109fb5970, 0xc0002ac960}, 0xc0002aa280)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc0002a4680?}, {0x109fb5970?, 0xc0002ac960?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc0002882d0, {0x109fb5fd0, 0xc0000a78f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:09 server.go:3679: http: panic serving 127.0.0.1:50298: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 22 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc00019fe90?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc00020a1e0}, {0x0, 0x0}, {0xc000207aa8?, 0x72?, 0xc000207ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc00020a1e0?}, 0xc000207b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc00020a1e0?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc00020a1e0}, 0xc0001e6500)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc0001da480?}, {0x109d64970?, 0xc00020a1e0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc0001f62d0, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:10 server.go:3679: http: panic serving 127.0.0.1:50299: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 5 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc00022c3c0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc00020a4b0}, {0x0, 0x0}, {0xc000075aa8?, 0x72?, 0xc000075ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc00020a4b0?}, 0xc000075b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc00020a4b0?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc00020a4b0}, 0xc0000a0000)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000042080?}, {0x109d64970?, 0xc00020a4b0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00009a000, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:10 server.go:3679: http: panic serving 127.0.0.1:50300: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 25 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc000098510?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc0000a20f0}, {0x0, 0x0}, {0xc000075aa8?, 0x72?, 0xc000075ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc0000a20f0?}, 0xc000075b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc0000a20f0?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc0000a20f0}, 0xc0001e6640)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc0001da900?}, {0x109d64970?, 0xc0000a20f0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc0001f6510, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:12 server.go:3679: http: panic serving 127.0.0.1:50301: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 26 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc0000989c0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc0000a23c0}, {0x0, 0x0}, {0xc000070aa8?, 0x72?, 0xc000070ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc0000a23c0?}, 0xc000070b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc0000a23c0?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc0000a23c0}, 0xc0001e6780)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc0001da980?}, {0x109d64970?, 0xc0000a23c0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc0001f65a0, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:12 server.go:3679: http: panic serving 127.0.0.1:50302: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 8 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc000098f30?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc0000a2690}, {0x0, 0x0}, {0xc000070aa8?, 0x72?, 0xc000070ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc0000a2690?}, 0xc000070b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc0000a2690?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc0000a2690}, 0xc0000a0140)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc0000424c0?}, {0x109d64970?, 0xc0000a2690?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00009a1b0, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:12 server.go:3679: http: panic serving 127.0.0.1:50303: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 34 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc0001184e0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc00013a0f0}, {0x0, 0x0}, {0xc00012caa8?, 0x72?, 0xc00012cad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc00013a0f0?}, 0xc00012cb30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc00013a0f0?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc00013a0f0}, 0xc000138000)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000136000?}, {0x109d64970?, 0xc00013a0f0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00011c000, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:12 server.go:3679: http: panic serving 127.0.0.1:50304: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 36 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc00022c9c0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc00020a780}, {0x0, 0x0}, {0xc00012caa8?, 0x72?, 0xc00012cad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc00020a780?}, 0xc00012cb30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc00020a780?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc00020a780}, 0xc000138140)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000136240?}, {0x109d64970?, 0xc00020a780?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00011c120, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:13 server.go:3679: http: panic serving 127.0.0.1:50305: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 37 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc00022cdb0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc00013a3c0}, {0x0, 0x0}, {0xc00012daa8?, 0x72?, 0xc00012dad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc00013a3c0?}, 0xc00012db30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc00013a3c0?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc00013a3c0}, 0xc000138280)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc0001362c0?}, {0x109d64970?, 0xc00013a3c0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00011c1b0, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:13 server.go:3679: http: panic serving 127.0.0.1:50306: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 28 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc00022d2c0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc00020ab40}, {0x0, 0x0}, {0xc00012daa8?, 0x72?, 0xc00012dad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc00020ab40?}, 0xc00012db30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc00020ab40?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc00020ab40}, 0xc0001e68c0)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc0001dad00?}, {0x109d64970?, 0xc00020ab40?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc0001f66c0, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:13 server.go:3679: http: panic serving 127.0.0.1:50307: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 30 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc00022d7d0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc00020ae10}, {0x0, 0x0}, {0xc00012daa8?, 0x72?, 0xc00012dad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc00020ae10?}, 0xc00012db30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc00020ae10?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc00020ae10}, 0xc0001e6a00)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc0001daf40?}, {0x109d64970?, 0xc00020ae10?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc0001f67e0, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:13 server.go:3679: http: panic serving 127.0.0.1:50308: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 39 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc000118bd0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc00013a5a0}, {0x0, 0x0}, {0xc00012eaa8?, 0x72?, 0xc00012ead0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc00013a5a0?}, 0xc00012eb30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc00013a5a0?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc00013a5a0}, 0xc0001383c0)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000136400?}, {0x109d64970?, 0xc00013a5a0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00011c2d0, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:13 server.go:3679: http: panic serving 127.0.0.1:50309: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 50 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc000119080?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc00013a870}, {0x0, 0x0}, {0xc000128aa8?, 0x72?, 0xc000128ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc00013a870?}, 0xc000128b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc00013a870?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc00013a870}, 0xc00029a000)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000294000?}, {0x109d64970?, 0xc00013a870?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc000288000, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:13 server.go:3679: http: panic serving 127.0.0.1:50310: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 42 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc0001195f0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc00013ab40}, {0x0, 0x0}, {0xc000128aa8?, 0x72?, 0xc000128ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc00013ab40?}, 0xc000128b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc00013ab40?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc00013ab40}, 0xc000138500)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000136800?}, {0x109d64970?, 0xc00013ab40?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00011c480, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:14 server.go:3679: http: panic serving 127.0.0.1:50311: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 32 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc000119aa0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc00013ae10}, {0x0, 0x0}, {0xc000128aa8?, 0x72?, 0xc000128ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc00013ae10?}, 0xc000128b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc00013ae10?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc00013ae10}, 0xc000138640)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000136a40?}, {0x109d64970?, 0xc00013ae10?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc0001f6900, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:14 server.go:3679: http: panic serving 127.0.0.1:50312: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 51 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc0002865a0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc00029c0f0}, {0x0, 0x0}, {0xc000129aa8?, 0x72?, 0xc000129ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc00029c0f0?}, 0xc000129b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc00029c0f0?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc00029c0f0}, 0xc00029a140)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc0002940c0?}, {0x109d64970?, 0xc00029c0f0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc000288090, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:14 server.go:3679: http: panic serving 127.0.0.1:50313: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 45 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc00017e030?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc00013b0e0}, {0x0, 0x0}, {0xc000128aa8?, 0x72?, 0xc000128ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc00013b0e0?}, 0xc000128b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc00013b0e0?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc00013b0e0}, 0xc000138780)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000136c80?}, {0x109d64970?, 0xc00013b0e0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00011c630, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:14 server.go:3679: http: panic serving 127.0.0.1:50314: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 47 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc00017e540?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc00013b3b0}, {0x0, 0x0}, {0xc000128aa8?, 0x72?, 0xc000128ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc00013b3b0?}, 0xc000128b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc00013b3b0?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc00013b3b0}, 0xc0001388c0)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000136ec0?}, {0x109d64970?, 0xc00013b3b0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00011c750, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:14 server.go:3679: http: panic serving 127.0.0.1:50315: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 49 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc00017eab0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc00013b680}, {0x0, 0x0}, {0xc00012daa8?, 0x72?, 0xc00012dad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc00013b680?}, 0xc00012db30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc00013b680?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc00013b680}, 0xc0001e6b40)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc0001db180?}, {0x109d64970?, 0xc00013b680?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00011c870, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:14 server.go:3679: http: panic serving 127.0.0.1:50316: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 66 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc00017ef30?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc00013b950}, {0x0, 0x0}, {0xc000128aa8?, 0x72?, 0xc000128ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc00013b950?}, 0xc000128b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc00013b950?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc00013b950}, 0xc000138a00)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000137100?}, {0x109d64970?, 0xc00013b950?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00011c900, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:14 server.go:3679: http: panic serving 127.0.0.1:50317: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 53 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc00017f3e0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc00013bc20}, {0x0, 0x0}, {0xc000128aa8?, 0x72?, 0xc000128ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc00013bc20?}, 0xc000128b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc00013bc20?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc00013bc20}, 0xc000138b40)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000137500?}, {0x109d64970?, 0xc00013bc20?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc0002881b0, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:14 server.go:3679: http: panic serving 127.0.0.1:50318: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 70 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc00022dd10?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc00020b0e0}, {0x0, 0x0}, {0xc000129aa8?, 0x72?, 0xc000129ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc00020b0e0?}, 0xc000129b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc00020b0e0?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc00020b0e0}, 0xc00029a280)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000294300?}, {0x109d64970?, 0xc00020b0e0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00011cb40, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:14 server.go:3679: http: panic serving 127.0.0.1:50319: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 71 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc000272210?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc00020b3b0}, {0x0, 0x0}, {0xc00012caa8?, 0x72?, 0xc00012cad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc00020b3b0?}, 0xc00012cb30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc00020b3b0?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc00020b3b0}, 0xc0001e6c80)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc0001db200?}, {0x109d64970?, 0xc00020b3b0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00011cbd0, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:14 server.go:3679: http: panic serving 127.0.0.1:50320: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 83 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc000272720?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc00020b680}, {0x0, 0x0}, {0xc00012caa8?, 0x72?, 0xc00012cad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc00020b680?}, 0xc00012cb30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc00020b680?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc00020b680}, 0xc0001e6dc0)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc0001db600?}, {0x109d64970?, 0xc00020b680?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc0001f6ab0, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:14 server.go:3679: http: panic serving 127.0.0.1:50321: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 85 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc0000993b0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc0000a2960}, {0x0, 0x0}, {0xc00012caa8?, 0x72?, 0xc00012cad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc0000a2960?}, 0xc00012cb30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc0000a2960?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc0000a2960}, 0xc0001e6f00)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc0001db840?}, {0x109d64970?, 0xc0000a2960?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc0001f6bd0, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:14 server.go:3679: http: panic serving 127.0.0.1:50322: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 11 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc0000998c0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc0000a2c30}, {0x0, 0x0}, {0xc00012caa8?, 0x72?, 0xc00012cad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc0000a2c30?}, 0xc00012cb30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc0000a2c30?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc0000a2c30}, 0xc0000a0280)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc0000428c0?}, {0x109d64970?, 0xc0000a2c30?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00009a360, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:14 server.go:3679: http: panic serving 127.0.0.1:50323: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 13 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc000286ab0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc00029c3c0}, {0x0, 0x0}, {0xc000070aa8?, 0x72?, 0xc000070ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc00029c3c0?}, 0xc000070b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc00029c3c0?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc00029c3c0}, 0xc0000a0500)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000042b80?}, {0x109d64970?, 0xc00029c3c0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00009a480, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:14 server.go:3679: http: panic serving 127.0.0.1:50324: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 14 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc000286f60?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc00029c690}, {0x0, 0x0}, {0xc00012caa8?, 0x72?, 0xc00012cad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc00029c690?}, 0xc00012cb30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc00029c690?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc00029c690}, 0xc0000a03c0)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000042b00?}, {0x109d64970?, 0xc00029c690?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00009a510, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:14 server.go:3679: http: panic serving 127.0.0.1:50325: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 56 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc0002874d0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc00029c960}, {0x0, 0x0}, {0xc00012caa8?, 0x72?, 0xc00012cad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc00029c960?}, 0xc00012cb30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc00029c960?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc00029c960}, 0xc00029a3c0)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000294700?}, {0x109d64970?, 0xc00029c960?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc000288360, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:15 server.go:3679: http: panic serving 127.0.0.1:50326: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 15 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc000272c30?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc00020b950}, {0x0, 0x0}, {0xc00012caa8?, 0x72?, 0xc00012cad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc00020b950?}, 0xc00012cb30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc00020b950?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc00020b950}, 0xc00029a500)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000294940?}, {0x109d64970?, 0xc00020b950?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00009a5a0, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:15 server.go:3679: http: panic serving 127.0.0.1:50327: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 16 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc000099f50?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc0000a2f00}, {0x0, 0x0}, {0xc000075aa8?, 0x72?, 0xc000075ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc0000a2f00?}, 0xc000075b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc0000a2f00?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc0000a2f00}, 0xc0000a0640)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000042c00?}, {0x109d64970?, 0xc0000a2f00?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00009a630, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:15 server.go:3679: http: panic serving 127.0.0.1:50328: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 99 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc0000fc570?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc0000a31d0}, {0x0, 0x0}, {0xc000075aa8?, 0x72?, 0xc000075ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc0000a31d0?}, 0xc000075b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc0000a31d0?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc0000a31d0}, 0xc0000a0780)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000042e40?}, {0x109d64970?, 0xc0000a31d0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00009a750, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:15 server.go:3679: http: panic serving 127.0.0.1:50329: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 100 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc0000fc9f0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc0000a34a0}, {0x0, 0x0}, {0xc000076aa8?, 0x72?, 0xc000076ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc0000a34a0?}, 0xc000076b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc0000a34a0?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc0000a34a0}, 0xc0000a08c0)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000042ec0?}, {0x109d64970?, 0xc0000a34a0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00009a7e0, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:15 server.go:3679: http: panic serving 127.0.0.1:50330: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 103 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc0000fcf00?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc0000a3770}, {0x0, 0x0}, {0xc000076aa8?, 0x72?, 0xc000076ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc0000a3770?}, 0xc000076b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc0000a3770?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc0000a3770}, 0xc0000a0a00)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc0000432c0?}, {0x109d64970?, 0xc0000a3770?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00009a990, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:15 server.go:3679: http: panic serving 127.0.0.1:50331: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 105 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc000287980?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc00029cc30}, {0x0, 0x0}, {0xc000075aa8?, 0x72?, 0xc000075ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc00029cc30?}, 0x0?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc00029cc30?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc00029cc30}, 0xc0000a0c80)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000043580?}, {0x109d64970?, 0xc00029cc30?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00009aab0, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:15 server.go:3679: http: panic serving 127.0.0.1:50332: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 106 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc000286480?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc00029c0f0}, {0x0, 0x0}, {0xc000076aa8?, 0x72?, 0xc000076ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc00029c0f0?}, 0xc000076b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc00029c0f0?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc00029c0f0}, 0xc0000a0b40)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000043500?}, {0x109d64970?, 0xc00029c0f0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00009ab40, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:15 server.go:3679: http: panic serving 127.0.0.1:50333: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 108 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc0002869f0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc00029c3c0}, {0x0, 0x0}, {0xc000076aa8?, 0x72?, 0xc000076ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc00029c3c0?}, 0xc000076b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc00029c3c0?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc00029c3c0}, 0xc0000a0000)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000294240?}, {0x109d64970?, 0xc00029c3c0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc000288090, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:15 server.go:3679: http: panic serving 127.0.0.1:50334: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 115 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc0000fc4e0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc0004a20f0}, {0x0, 0x0}, {0xc000077aa8?, 0x72?, 0xc000077ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc0004a20f0?}, 0xc000077b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc0004a20f0?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc0004a20f0}, 0xc0004a0000)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000136000?}, {0x109d64970?, 0xc0004a20f0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00009a000, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:15 server.go:3679: http: panic serving 127.0.0.1:50335: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 87 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc00019fad0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc0000a40f0}, {0x0, 0x0}, {0xc000495aa8?, 0x72?, 0xc000495ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc0000a40f0?}, 0xc000495b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc0000a40f0?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc0000a40f0}, 0xc0000a2000)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000042040?}, {0x109d64970?, 0xc0000a40f0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc0001f62d0, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:15 server.go:3679: http: panic serving 127.0.0.1:50336: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 89 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc000118090?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc0000a43c0}, {0x0, 0x0}, {0xc000495aa8?, 0x72?, 0xc000495ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc0000a43c0?}, 0xc000495b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc0000a43c0?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc0000a43c0}, 0xc0000a2140)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc0000422c0?}, {0x109d64970?, 0xc0000a43c0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc0001f6480, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:15 server.go:3679: http: panic serving 127.0.0.1:50337: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 91 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc000286ed0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc00029c690}, {0x0, 0x0}, {0xc000496aa8?, 0x72?, 0xc000496ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc00029c690?}, 0xc000496b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc00029c690?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc00029c690}, 0xc0000a23c0)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000042580?}, {0x109d64970?, 0xc00029c690?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc0001f65a0, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:15 server.go:3679: http: panic serving 127.0.0.1:50338: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 92 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc0000fc990?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc0004a23c0}, {0x0, 0x0}, {0xc000495aa8?, 0x72?, 0xc000495ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc0004a23c0?}, 0xc000495b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc0004a23c0?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc0004a23c0}, 0xc0000a2280)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000042500?}, {0x109d64970?, 0xc0004a23c0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc0001f6630, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:15 server.go:3679: http: panic serving 127.0.0.1:50339: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 93 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc0000fce70?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc0004a2690}, {0x0, 0x0}, {0xc000496aa8?, 0x72?, 0xc000496ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc0004a2690?}, 0xc000496b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc0004a2690?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc0004a2690}, 0xc0000a0140)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000294640?}, {0x109d64970?, 0xc0004a2690?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc0001f66c0, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:15 server.go:3679: http: panic serving 127.0.0.1:50340: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 119 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc0000fd4a0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc0004a2960}, {0x0, 0x0}, {0xc000496aa8?, 0x72?, 0xc000496ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc0004a2960?}, 0xc000496b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc0004a2960?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc0004a2960}, 0xc0004a0140)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000136600?}, {0x109d64970?, 0xc0004a2960?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00009a240, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:16 server.go:3679: http: panic serving 127.0.0.1:50341: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 121 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc0000fd9b0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc0004a2c30}, {0x0, 0x0}, {0xc000496aa8?, 0x72?, 0xc000496ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc0004a2c30?}, 0xc000496b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc0004a2c30?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc0004a2c30}, 0xc0004a0280)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000136840?}, {0x109d64970?, 0xc0004a2c30?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00009a360, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:16 server.go:3679: http: panic serving 127.0.0.1:50342: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 123 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc00022c4b0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc00011a0f0}, {0x0, 0x0}, {0xc000496aa8?, 0x72?, 0xc000496ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc00011a0f0?}, 0xc000496b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc00011a0f0?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc00011a0f0}, 0xc0004a03c0)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000136a80?}, {0x109d64970?, 0xc00011a0f0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00009a480, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:16 server.go:3679: http: panic serving 127.0.0.1:50343: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 124 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc000118690?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc00011a3c0}, {0x0, 0x0}, {0xc000495aa8?, 0x72?, 0xc000495ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc00011a3c0?}, 0xc000495b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc00011a3c0?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc00011a3c0}, 0xc0004a0500)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000136b00?}, {0x109d64970?, 0xc00011a3c0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00009a510, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:16 server.go:3679: http: panic serving 127.0.0.1:50344: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 125 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc000118b70?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc0000a4780}, {0x0, 0x0}, {0xc000077aa8?, 0x72?, 0xc000077ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc0000a4780?}, 0xc000077b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc0000a4780?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc0000a4780}, 0xc0004a0640)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000136b80?}, {0x109d64970?, 0xc0000a4780?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00009a5a0, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:18 server.go:3679: http: panic serving 127.0.0.1:50345: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 95 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc000098060?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc0004a2e10}, {0x0, 0x0}, {0xc000495aa8?, 0x72?, 0xc000495ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc0004a2e10?}, 0xc000495b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc0004a2e10?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc0004a2e10}, 0xc0000a2640)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc0000429c0?}, {0x109d64970?, 0xc0004a2e10?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc0001f67e0, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:18 server.go:3679: http: panic serving 127.0.0.1:50346: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 96 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc000098510?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc0004a2ff0}, {0x0, 0x0}, {0xc000077aa8?, 0x72?, 0xc000077ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc0004a2ff0?}, 0xc000077b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc0004a2ff0?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc0004a2ff0}, 0xc0000a2500)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000042940?}, {0x109d64970?, 0xc0004a2ff0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc0001f6870, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:18 server.go:3679: http: panic serving 127.0.0.1:50347: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 128 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc000098ab0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc0004a31d0}, {0x0, 0x0}, {0xc000077aa8?, 0x72?, 0xc000077ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc0004a31d0?}, 0xc000077b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc0004a31d0?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc0004a31d0}, 0xc0004a0780)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000136f80?}, {0x109d64970?, 0xc0004a31d0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00009a750, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:11:19 server.go:3679: http: panic serving 127.0.0.1:50348: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 130 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x109cfebe0?, 0xc000098fc0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x109d64970, 0xc0004a34a0}, {0x0, 0x0}, {0xc000077aa8?, 0x72?, 0xc000077ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x109d64970?, 0xc0004a34a0?}, 0xc000077b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a062a00?, {0x109d64970?, 0xc0004a34a0?}, 0x109991816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10975ab39?, {0x109d64970, 0xc0004a34a0}, 0xc0004a08c0)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc0001371c0?}, {0x109d64970?, 0xc0004a34a0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00009a870, {0x109d64fd0, 0xc00019f8f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:15:22 server.go:3679: http: panic serving 127.0.0.1:50355: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 20 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x1018cabe0?, 0xc000187b00?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x101930970, 0xc0001e41e0}, {0x0, 0x0}, {0xc0001ddaa8?, 0x72?, 0xc0001ddad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x101930970?, 0xc0001e41e0?}, 0xc0001ddb30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x101c2ea00?, {0x101930970?, 0xc0001e41e0?}, 0x10155d816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x101326b39?, {0x101930970, 0xc0001e41e0}, 0xc0001ae500)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc00019a480?}, {0x101930970?, 0xc0001e41e0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc0001c22d0, {0x101930fd0, 0xc000187560})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:15:23 server.go:3679: http: panic serving 127.0.0.1:50356: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 34 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x1018cabe0?, 0xc000210030?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x101930970, 0xc0001e44b0}, {0x0, 0x0}, {0xc000070aa8?, 0x72?, 0xc000070ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x101930970?, 0xc0001e44b0?}, 0xc000070b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x101c2ea00?, {0x101930970?, 0xc0001e44b0?}, 0x10155d816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x101326b39?, {0x101930970, 0xc0001e44b0}, 0xc000130000)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc00012a000?}, {0x101930970?, 0xc0001e44b0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc000118000, {0x101930fd0, 0xc000187560})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:15:23 server.go:3679: http: panic serving 127.0.0.1:50357: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 35 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x1018cabe0?, 0xc0000a67e0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x101930970, 0xc0000ce0f0}, {0x0, 0x0}, {0xc000071aa8?, 0x72?, 0xc000071ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x101930970?, 0xc0000ce0f0?}, 0xc000071b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x101c2ea00?, {0x101930970?, 0xc0000ce0f0?}, 0x10155d816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x101326b39?, {0x101930970, 0xc0000ce0f0}, 0xc000130140)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc00012a0c0?}, {0x101930970?, 0xc0000ce0f0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc000118090, {0x101930fd0, 0xc000187560})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:15:23 server.go:3679: http: panic serving 127.0.0.1:50358: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 8 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x1018cabe0?, 0xc000114510?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x101930970, 0xc0001e4780}, {0x0, 0x0}, {0xc000071aa8?, 0x72?, 0xc000071ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x101930970?, 0xc0001e4780?}, 0xc000071b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x101c2ea00?, {0x101930970?, 0xc0001e4780?}, 0x10155d816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x101326b39?, {0x101930970, 0xc0001e4780}, 0xc0000f6000)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000042240?}, {0x101930970?, 0xc0001e4780?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc0000cc090, {0x101930fd0, 0xc000187560})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:15:28 server.go:3679: http: panic serving 127.0.0.1:50359: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 36 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x1018cabe0?, 0xc000114a20?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x101930970, 0xc0001561e0}, {0x0, 0x0}, {0xc000071aa8?, 0x72?, 0xc000071ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x101930970?, 0xc0001561e0?}, 0xc000071b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x101c2ea00?, {0x101930970?, 0xc0001561e0?}, 0x10155d816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x101326b39?, {0x101930970, 0xc0001561e0}, 0xc000130280)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc00012a2c0?}, {0x101930970?, 0xc0001561e0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc000118120, {0x101930fd0, 0xc000187560})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:15:29 server.go:3679: http: panic serving 127.0.0.1:50360: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 38 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x1018cabe0?, 0xc000286450?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x101930970, 0xc0002a0000}, {0x0, 0x0}, {0xc000071aa8?, 0x72?, 0xc000071ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x101930970?, 0xc0002a0000?}, 0xc000071b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x101c2ea00?, {0x101930970?, 0xc0002a0000?}, 0x10155d816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x101326b39?, {0x101930970, 0xc0002a0000}, 0xc0001303c0)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc00012a500?}, {0x101930970?, 0xc0002a0000?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc000118240, {0x101930fd0, 0xc000187560})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:15:29 server.go:3679: http: panic serving 127.0.0.1:50361: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 39 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x1018cabe0?, 0xc000286900?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x101930970, 0xc0002a01e0}, {0x0, 0x0}, {0xc000072aa8?, 0x72?, 0xc000072ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x101930970?, 0xc0002a01e0?}, 0xc000072b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x101c2ea00?, {0x101930970?, 0xc0002a01e0?}, 0x10155d816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x101326b39?, {0x101930970, 0xc0002a01e0}, 0xc000130500)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc00012a580?}, {0x101930970?, 0xc0002a01e0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc0001182d0, {0x101930fd0, 0xc000187560})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:15:30 server.go:3679: http: panic serving 127.0.0.1:50362: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 52 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x1018cabe0?, 0xc0000a6d50?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x101930970, 0xc0000ce3c0}, {0x0, 0x0}, {0xc000072aa8?, 0x72?, 0xc000072ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x101930970?, 0xc0000ce3c0?}, 0xc000072b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x101c2ea00?, {0x101930970?, 0xc0000ce3c0?}, 0x10155d816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x101326b39?, {0x101930970, 0xc0000ce3c0}, 0xc0002e8000)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc0002a4380?}, {0x101930970?, 0xc0000ce3c0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc000282120, {0x101930fd0, 0xc000187560})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:21:09 server.go:3679: http: panic serving 127.0.0.1:50368: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 34 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x10e27dbe0?, 0xc000184cf0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x10e2e3970, 0xc0001a62d0}, {0x0, 0x0}, {0xc0000ddaa8?, 0x72?, 0xc0000ddad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x10e2e3970?, 0xc0001a62d0?}, 0xc0000ddb30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10e5e1a00?, {0x10e2e3970?, 0xc0001a62d0?}, 0x10df10816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10dcd9b39?, {0x10e2e3970, 0xc0001a62d0}, 0xc0001c4000)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000196180?}, {0x10e2e3970?, 0xc0001a62d0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00019c1b0, {0x10e2e3fd0, 0xc000184750})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:21:23 server.go:3679: http: panic serving 127.0.0.1:50369: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 21 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x10e27dbe0?, 0xc0000a6bd0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x10e2e3970, 0xc0000e8000}, {0x0, 0x0}, {0xc000075aa8?, 0x72?, 0xc000075ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x10e2e3970?, 0xc0000e8000?}, 0xc000075b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10e5e1a00?, {0x10e2e3970?, 0xc0000e8000?}, 0x10df10816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10dcd9b39?, {0x10e2e3970, 0xc0000e8000}, 0xc0000d0280)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000042200?}, {0x10e2e3970?, 0xc0000e8000?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc000156120, {0x10e2e3fd0, 0xc000184750})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:21:23 server.go:3679: http: panic serving 127.0.0.1:50371: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 36 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x10e27dbe0?, 0xc000216450?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x10e2e3970, 0xc000230000}, {0x0, 0x0}, {0xc000070aa8?, 0x72?, 0xc000070ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x10e2e3970?, 0xc000230000?}, 0xc000070b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10e5e1a00?, {0x10e2e3970?, 0xc000230000?}, 0x10df10816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10dcd9b39?, {0x10e2e3970, 0xc000230000}, 0xc0001c4140)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000196440?}, {0x10e2e3970?, 0xc000230000?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00019c360, {0x10e2e3fd0, 0xc000184750})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:21:23 server.go:3679: http: panic serving 127.0.0.1:50372: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 51 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x10e27dbe0?, 0xc000216960?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x10e2e3970, 0xc0002301e0}, {0x0, 0x0}, {0xc000070aa8?, 0x72?, 0xc000070ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x10e2e3970?, 0xc0002301e0?}, 0xc000070b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10e5e1a00?, {0x10e2e3970?, 0xc0002301e0?}, 0x10df10816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10dcd9b39?, {0x10e2e3970, 0xc0002301e0}, 0xc000268000)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc0002341c0?}, {0x10e2e3970?, 0xc0002301e0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc000212090, {0x10e2e3fd0, 0xc000184750})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:21:25 server.go:3679: http: panic serving 127.0.0.1:50373: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 37 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x10e27dbe0?, 0xc0001852c0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x10e2e3970, 0xc0001a65a0}, {0x0, 0x0}, {0xc000071aa8?, 0x72?, 0xc000071ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x10e2e3970?, 0xc0001a65a0?}, 0xc000071b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10e5e1a00?, {0x10e2e3970?, 0xc0001a65a0?}, 0x10df10816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10dcd9b39?, {0x10e2e3970, 0xc0001a65a0}, 0xc0001c4280)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc0001964c0?}, {0x10e2e3970?, 0xc0001a65a0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00019c3f0, {0x10e2e3fd0, 0xc000184750})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:23:08 server.go:3679: http: panic serving 127.0.0.1:50383: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 54 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x10e27dbe0?, 0xc000216f00?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x10e2e3970, 0xc0002304b0}, {0x0, 0x0}, {0xc000070aa8?, 0x72?, 0xc000070ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x10e2e3970?, 0xc0002304b0?}, 0xc000070b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10e5e1a00?, {0x10e2e3970?, 0xc0002304b0?}, 0x10df10816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10dcd9b39?, {0x10e2e3970, 0xc0002304b0}, 0xc000268280)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000234480?}, {0x10e2e3970?, 0xc0002304b0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc000212240, {0x10e2e3fd0, 0xc000184750})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:27:19 server.go:3679: http: panic serving 127.0.0.1:50393: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 9 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x101661be0?, 0xc0000a7e90?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x1016c7970, 0xc0000fe1e0}, {0x0, 0x0}, {0xc0000fbaa8?, 0x72?, 0xc0000fbad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x1016c7970?, 0xc0000fe1e0?}, 0xc0000fbb30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x1019c5a00?, {0x1016c7970?, 0xc0000fe1e0?}, 0x1012f4816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x1010bdb39?, {0x1016c7970, 0xc0000fe1e0}, 0xc0000dc500)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000042500?}, {0x1016c7970?, 0xc0000fe1e0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc0000ec2d0, {0x1016c7fd0, 0xc0000a78f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:27:20 server.go:3679: http: panic serving 127.0.0.1:50394: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 18 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x101661be0?, 0xc0001a63c0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x1016c7970, 0xc0000fe4b0}, {0x0, 0x0}, {0xc000070aa8?, 0x72?, 0xc000070ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x1016c7970?, 0xc0000fe4b0?}, 0xc000070b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x1019c5a00?, {0x1016c7970?, 0xc0000fe4b0?}, 0x1012f4816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x1010bdb39?, {0x1016c7970, 0xc0000fe4b0}, 0xc00021a000)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000214000?}, {0x1016c7970?, 0xc0000fe4b0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc000208000, {0x1016c7fd0, 0xc0000a78f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:27:20 server.go:3679: http: panic serving 127.0.0.1:50395: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 34 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x101661be0?, 0xc000204480?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x1016c7970, 0xc0000fe780}, {0x0, 0x0}, {0xc000124aa8?, 0x72?, 0xc000124ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x1016c7970?, 0xc0000fe780?}, 0xc000124b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x1019c5a00?, {0x1016c7970?, 0xc0000fe780?}, 0x1012f4816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x1010bdb39?, {0x1016c7970, 0xc0000fe780}, 0xc000132000)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc00012e000?}, {0x1016c7970?, 0xc0000fe780?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00011c000, {0x1016c7fd0, 0xc0000a78f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:27:20 server.go:3679: http: panic serving 127.0.0.1:50396: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 13 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x101661be0?, 0xc000204900?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x1016c7970, 0xc00023e1e0}, {0x0, 0x0}, {0xc000070aa8?, 0x72?, 0xc000070ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x1016c7970?, 0xc00023e1e0?}, 0xc000070b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x1019c5a00?, {0x1016c7970?, 0xc00023e1e0?}, 0x1012f4816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x1010bdb39?, {0x1016c7970, 0xc00023e1e0}, 0xc0000dc640)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000042a00?}, {0x1016c7970?, 0xc00023e1e0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc0000ec5a0, {0x1016c7fd0, 0xc0000a78f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:39:00 server.go:3679: http: panic serving 127.0.0.1:50420: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 20 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x10a066be0?, 0xc000113590?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x10a0cc970, 0xc0001621e0}, {0x0, 0x0}, {0xc00015baa8?, 0x72?, 0xc00015bad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x10a0cc970?, 0xc0001621e0?}, 0xc00015bb30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a3caa00?, {0x10a0cc970?, 0xc0001621e0?}, 0x109cf9816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x109ac2b39?, {0x10a0cc970, 0xc0001621e0}, 0xc000146280)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc0001323c0?}, {0x10a0cc970?, 0xc0001621e0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc0001262d0, {0x10a0ccfd0, 0xc000112ff0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:39:01 server.go:3679: http: panic serving 127.0.0.1:50421: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 7 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x10a066be0?, 0xc000113a40?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x10a0cc970, 0xc0001624b0}, {0x0, 0x0}, {0xc000076aa8?, 0x72?, 0xc000076ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x10a0cc970?, 0xc0001624b0?}, 0xc000076b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a3caa00?, {0x10a0cc970?, 0xc0001624b0?}, 0x109cf9816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x109ac2b39?, {0x10a0cc970, 0xc0001624b0}, 0xc0000dc280)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000042140?}, {0x10a0cc970?, 0xc0001624b0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc0000e6000, {0x10a0ccfd0, 0xc000112ff0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:39:01 server.go:3679: http: panic serving 127.0.0.1:50422: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 34 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x10a066be0?, 0xc000113f20?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x10a0cc970, 0xc000162780}, {0x0, 0x0}, {0xc000070aa8?, 0x72?, 0xc000070ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x10a0cc970?, 0xc000162780?}, 0xc000070b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a3caa00?, {0x10a0cc970?, 0xc000162780?}, 0x109cf9816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x109ac2b39?, {0x10a0cc970, 0xc000162780}, 0xc000222000)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc00021c000?}, {0x10a0cc970?, 0xc000162780?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc000208000, {0x10a0ccfd0, 0xc000112ff0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:39:01 server.go:3679: http: panic serving 127.0.0.1:50423: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 24 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x10a066be0?, 0xc0001b84b0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x10a0cc970, 0xc000162a50}, {0x0, 0x0}, {0xc000070aa8?, 0x72?, 0xc000070ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x10a0cc970?, 0xc000162a50?}, 0xc000070b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a3caa00?, {0x10a0cc970?, 0xc000162a50?}, 0x109cf9816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x109ac2b39?, {0x10a0cc970, 0xc000162a50}, 0xc0001463c0)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000132a00?}, {0x10a0cc970?, 0xc000162a50?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc0001265a0, {0x10a0ccfd0, 0xc000112ff0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:39:06 server.go:3679: http: panic serving 127.0.0.1:50424: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 26 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x10a066be0?, 0xc0001b89c0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x10a0cc970, 0xc000162d20}, {0x0, 0x0}, {0xc000070aa8?, 0x72?, 0xc000070ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x10a0cc970?, 0xc000162d20?}, 0xc000070b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x87
+net/http.HandlerFunc.ServeHTTP(0x10a3caa00?, {0x10a0cc970?, 0xc000162d20?}, 0x109cf9816?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x109ac2b39?, {0x10a0cc970, 0xc000162d20}, 0xc000146500)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000132c40?}, {0x10a0cc970?, 0xc000162d20?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc0001266c0, {0x10a0ccfd0, 0xc000112ff0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:42:32 server.go:3679: http: panic serving 127.0.0.1:50435: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 22 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x1069bebe0?, 0xc000125ad0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x106a24970, 0xc0001921e0}, {0x106989600, 0x106a1e7f0}, {0xc00018dab8?, 0x2000000000000?, 0x14d9b6688?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x106a24970?, 0xc0001921e0?}, 0xc00018db30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x6f
+net/http.HandlerFunc.ServeHTTP(0x106d22a00?, {0x106a24970?, 0xc0001921e0?}, 0x106651836?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10641ab59?, {0x106a24970, 0xc0001921e0}, 0xc00016e500)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000162480?}, {0x106a24970?, 0xc0001921e0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00017e2d0, {0x106a24fd0, 0xc0001258f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:42:33 server.go:3679: http: panic serving 127.0.0.1:50436: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 24 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x1069bebe0?, 0xc000204150?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x106a24970, 0xc00022c0f0}, {0x106989600, 0x106a1e7f0}, {0xc000070ab8?, 0x2000000000000?, 0x14d9f5008?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x106a24970?, 0xc00022c0f0?}, 0xc000070b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x6f
+net/http.HandlerFunc.ServeHTTP(0x106d22a00?, {0x106a24970?, 0xc00022c0f0?}, 0x106651836?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10641ab59?, {0x106a24970, 0xc00022c0f0}, 0xc00016e640)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc0001625c0?}, {0x106a24970?, 0xc00022c0f0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00017e480, {0x106a24fd0, 0xc0001258f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:42:33 server.go:3679: http: panic serving 127.0.0.1:50437: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 34 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x1069bebe0?, 0xc000204240?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x106a24970, 0xc00022c3c0}, {0x106989600, 0x106a1e7f0}, {0xc00021aab8?, 0x2000000000000?, 0x14d9f5008?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x106a24970?, 0xc00022c3c0?}, 0xc00021ab30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x6f
+net/http.HandlerFunc.ServeHTTP(0x106d22a00?, {0x106a24970?, 0xc00022c3c0?}, 0x106651836?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10641ab59?, {0x106a24970, 0xc00022c3c0}, 0xc00022a000)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000224000?}, {0x106a24970?, 0xc00022c3c0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc000208000, {0x106a24fd0, 0xc0001258f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:42:33 server.go:3679: http: panic serving 127.0.0.1:50438: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 37 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x1069bebe0?, 0xc000125c20?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x106a24970, 0xc0001924b0}, {0x106989600, 0x106a1e7f0}, {0xc00021aab8?, 0x2000000000000?, 0x14d9b6688?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x106a24970?, 0xc0001924b0?}, 0xc00021ab30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x6f
+net/http.HandlerFunc.ServeHTTP(0x106d22a00?, {0x106a24970?, 0xc0001924b0?}, 0x106651836?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10641ab59?, {0x106a24970, 0xc0001924b0}, 0xc00022a140)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000224140?}, {0x106a24970?, 0xc0001924b0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc0002081b0, {0x106a24fd0, 0xc0001258f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:42:36 server.go:3679: http: panic serving 127.0.0.1:50439: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 26 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x1069bebe0?, 0xc0002043f0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x106a24970, 0xc00022c5a0}, {0x106989600, 0x106a1e7f0}, {0xc00021aab8?, 0x2000000000000?, 0x14d9f5008?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x106a24970?, 0xc00022c5a0?}, 0xc00021ab30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x6f
+net/http.HandlerFunc.ServeHTTP(0x106d22a00?, {0x106a24970?, 0xc00022c5a0?}, 0x106651836?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10641ab59?, {0x106a24970, 0xc00022c5a0}, 0xc00016e780)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000162680?}, {0x106a24970?, 0xc00022c5a0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00017e5a0, {0x106a24fd0, 0xc0001258f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:42:37 server.go:3679: http: panic serving 127.0.0.1:50440: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 39 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x1069bebe0?, 0xc0002045d0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x106a24970, 0xc00022c870}, {0x106989600, 0x106a1e7f0}, {0xc00021aab8?, 0x2000000000000?, 0x14d9f5008?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x106a24970?, 0xc00022c870?}, 0xc00021ab30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x6f
+net/http.HandlerFunc.ServeHTTP(0x106d22a00?, {0x106a24970?, 0xc00022c870?}, 0x106651836?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10641ab59?, {0x106a24970, 0xc00022c870}, 0xc00022a280)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000224200?}, {0x106a24970?, 0xc00022c870?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc0002082d0, {0x106a24fd0, 0xc0001258f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:42:37 server.go:3679: http: panic serving 127.0.0.1:50441: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 40 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x1069bebe0?, 0xc000204690?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x106a24970, 0xc00022cb40}, {0x106989600, 0x106a1e7f0}, {0xc000070ab8?, 0x2000000000000?, 0x14d9f5008?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x106a24970?, 0xc00022cb40?}, 0xc000070b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x6f
+net/http.HandlerFunc.ServeHTTP(0x106d22a00?, {0x106a24970?, 0xc00022cb40?}, 0x106651836?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10641ab59?, {0x106a24970, 0xc00022cb40}, 0xc00022a3c0)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000224280?}, {0x106a24970?, 0xc00022cb40?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc000208360, {0x106a24fd0, 0xc0001258f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/15 03:42:37 server.go:3679: http: panic serving 127.0.0.1:50442: open app/views/templates/public_navbar.html: no such file or directory
+goroutine 43 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x1069bebe0?, 0xc00009a090?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x106a24970, 0xc0000980f0}, {0x106989600, 0x106a1e7f0}, {0xc000070ab8?, 0x2000000000000?, 0x106d8c3f0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.top({0x106a24970?, 0xc0000980f0?}, 0xc000070b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_main.go:11 +0x6f
+net/http.HandlerFunc.ServeHTTP(0x106d22a00?, {0x106a24970?, 0xc0000980f0?}, 0x106651836?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10641ab59?, {0x106a24970, 0xc0000980f0}, 0xc00022a500)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000224380?}, {0x106a24970?, 0xc0000980f0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc000208510, {0x106a24fd0, 0xc0001258f0})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/17 09:10:11 server.go:29: Template execution error: html/template:layout.html:13:50: no such template "content"
+2025/12/17 09:17:46 server.go:3679: http: panic serving 127.0.0.1:52725: template: login.html:34: unexpected EOF
+goroutine 7 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x101779fc0?, 0xc0001121a0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x1017fa190, 0xc0001220f0}, {0x0, 0x0}, {0xc00003daa8?, 0x72?, 0xc00003dad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:16 +0x50b
+todo/app/controllers.login({0x1017fa190?, 0xc0001220f0?}, 0xc00003db30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_auth.go:29 +0x87
+net/http.HandlerFunc.ServeHTTP(0x101afba60?, {0x1017fa190?, 0xc0001220f0?}, 0x101423456?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x1011ec679?, {0x1017fa190, 0xc0001220f0}, 0xc00011c000)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc0000424c0?}, {0x1017fa190?, 0xc0001220f0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc0000ea2d0, {0x1017fa7f0, 0xc0000a7950})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/17 09:17:46 server.go:3679: http: panic serving 127.0.0.1:52726: template: login.html:34: unexpected EOF
+goroutine 21 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x101779fc0?, 0xc000112350?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x1017fa190, 0xc0001223c0}, {0x0, 0x0}, {0xc000070aa8?, 0x72?, 0xc000070ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:16 +0x50b
+todo/app/controllers.login({0x1017fa190?, 0xc0001223c0?}, 0xc000070b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_auth.go:29 +0x87
+net/http.HandlerFunc.ServeHTTP(0x101afba60?, {0x1017fa190?, 0xc0001223c0?}, 0x101423456?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x1011ec679?, {0x1017fa190, 0xc0001223c0}, 0xc00011c140)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000114340?}, {0x1017fa190?, 0xc0001223c0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc000120090, {0x1017fa7f0, 0xc0000a7950})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/17 09:17:47 server.go:3679: http: panic serving 127.0.0.1:52727: template: login.html:34: unexpected EOF
+goroutine 23 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x101779fc0?, 0xc000112500?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x1017fa190, 0xc000122690}, {0x0, 0x0}, {0xc000070aa8?, 0x72?, 0xc000070ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:16 +0x50b
+todo/app/controllers.login({0x1017fa190?, 0xc000122690?}, 0xc000070b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_auth.go:29 +0x87
+net/http.HandlerFunc.ServeHTTP(0x101afba60?, {0x1017fa190?, 0xc000122690?}, 0x101423456?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x1011ec679?, {0x1017fa190, 0xc000122690}, 0xc00011c280)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc0001146c0?}, {0x1017fa190?, 0xc000122690?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc0001201b0, {0x1017fa7f0, 0xc0000a7950})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/17 09:17:47 server.go:3679: http: panic serving 127.0.0.1:52728: template: login.html:34: unexpected EOF
+goroutine 25 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x101779fc0?, 0xc000292120?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x1017fa190, 0xc0002140f0}, {0x0, 0x0}, {0xc000070aa8?, 0x72?, 0xc000070ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:16 +0x50b
+todo/app/controllers.login({0x1017fa190?, 0xc0002140f0?}, 0xc000070b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_auth.go:29 +0x87
+net/http.HandlerFunc.ServeHTTP(0x101afba60?, {0x1017fa190?, 0xc0002140f0?}, 0x101423456?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x1011ec679?, {0x1017fa190, 0xc0002140f0}, 0xc00011c3c0)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000114a40?}, {0x1017fa190?, 0xc0002140f0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc0001202d0, {0x1017fa7f0, 0xc0000a7950})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/17 09:17:48 server.go:3679: http: panic serving 127.0.0.1:52729: template: login.html:34: unexpected EOF
+goroutine 26 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x101779fc0?, 0xc0002922c0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x1017fa190, 0xc0002c60f0}, {0x0, 0x0}, {0xc000071aa8?, 0x72?, 0xc000071ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:16 +0x50b
+todo/app/controllers.login({0x1017fa190?, 0xc0002c60f0?}, 0xc000071b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_auth.go:29 +0x87
+net/http.HandlerFunc.ServeHTTP(0x101afba60?, {0x1017fa190?, 0xc0002c60f0?}, 0x101423456?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x1011ec679?, {0x1017fa190, 0xc0002c60f0}, 0xc00011c500)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000114ac0?}, {0x1017fa190?, 0xc0002c60f0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc000120360, {0x1017fa7f0, 0xc0000a7950})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/17 09:17:48 server.go:3679: http: panic serving 127.0.0.1:52730: template: login.html:34: unexpected EOF
+goroutine 51 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x101779fc0?, 0xc000292470?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x1017fa190, 0xc0002c62d0}, {0x0, 0x0}, {0xc000071aa8?, 0x72?, 0xc000071ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:16 +0x50b
+todo/app/controllers.login({0x1017fa190?, 0xc0002c62d0?}, 0xc000071b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_auth.go:29 +0x87
+net/http.HandlerFunc.ServeHTTP(0x101afba60?, {0x1017fa190?, 0xc0002c62d0?}, 0x101423456?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x1011ec679?, {0x1017fa190, 0xc0002c62d0}, 0xc0002ea000)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc00028a580?}, {0x1017fa190?, 0xc0002c62d0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc0002ce090, {0x1017fa7f0, 0xc0000a7950})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/17 09:20:18 server.go:3679: http: panic serving 127.0.0.1:52735: template: login.html:34: unexpected EOF
+goroutine 9 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x110350fc0?, 0xc000024810?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x1103d1190, 0xc0000fe5a0}, {0x0, 0x0}, {0xc00003daa8?, 0x72?, 0xc00003dad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.login({0x1103d1190?, 0xc0000fe5a0?}, 0xc00003db30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_auth.go:29 +0x87
+net/http.HandlerFunc.ServeHTTP(0x1106d2a40?, {0x1103d1190?, 0xc0000fe5a0?}, 0x10fffa876?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10fdc3a99?, {0x1103d1190, 0xc0000fe5a0}, 0xc0000dc640)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000042500?}, {0x1103d1190?, 0xc0000fe5a0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc0000ec2d0, {0x1103d17f0, 0xc0000a7950})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/17 09:20:18 server.go:3679: http: panic serving 127.0.0.1:52736: template: login.html:34: unexpected EOF
+goroutine 18 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x110350fc0?, 0xc0000249a0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x1103d1190, 0xc0000fe870}, {0x0, 0x0}, {0xc000070aa8?, 0x72?, 0xc000070ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.login({0x1103d1190?, 0xc0000fe870?}, 0xc000070b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_auth.go:29 +0x87
+net/http.HandlerFunc.ServeHTTP(0x1106d2a40?, {0x1103d1190?, 0xc0000fe870?}, 0x10fffa876?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10fdc3a99?, {0x1103d1190, 0xc0000fe870}, 0xc00019c000)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000198000?}, {0x1103d1190?, 0xc0000fe870?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00018c000, {0x1103d17f0, 0xc0000a7950})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/17 09:20:18 server.go:3679: http: panic serving 127.0.0.1:52737: template: login.html:34: unexpected EOF
+goroutine 13 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x110350fc0?, 0xc000024b40?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x1103d1190, 0xc0000feb40}, {0x0, 0x0}, {0xc000070aa8?, 0x72?, 0xc000070ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.login({0x1103d1190?, 0xc0000feb40?}, 0xc000070b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_auth.go:29 +0x87
+net/http.HandlerFunc.ServeHTTP(0x1106d2a40?, {0x1103d1190?, 0xc0000feb40?}, 0x10fffa876?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10fdc3a99?, {0x1103d1190, 0xc0000feb40}, 0xc0000dc780)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000043040?}, {0x1103d1190?, 0xc0000feb40?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc0000ec6c0, {0x1103d17f0, 0xc0000a7950})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/17 09:20:19 server.go:3679: http: panic serving 127.0.0.1:52738: template: login.html:34: unexpected EOF
+goroutine 19 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x110350fc0?, 0xc000024cd0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x1103d1190, 0xc0000fee10}, {0x0, 0x0}, {0xc000071aa8?, 0x72?, 0xc000071ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.login({0x1103d1190?, 0xc0000fee10?}, 0xc000071b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_auth.go:29 +0x87
+net/http.HandlerFunc.ServeHTTP(0x1106d2a40?, {0x1103d1190?, 0xc0000fee10?}, 0x10fffa876?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10fdc3a99?, {0x1103d1190, 0xc0000fee10}, 0xc00019c140)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc0001980c0?}, {0x1103d1190?, 0xc0000fee10?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00018c090, {0x1103d17f0, 0xc0000a7950})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/17 09:20:19 server.go:3679: http: panic serving 127.0.0.1:52739: template: login.html:34: unexpected EOF
+goroutine 20 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x110350fc0?, 0xc000196150?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x1103d1190, 0xc0001140f0}, {0x0, 0x0}, {0xc000072aa8?, 0x72?, 0xc000072ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.login({0x1103d1190?, 0xc0001140f0?}, 0xc000072b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_auth.go:29 +0x87
+net/http.HandlerFunc.ServeHTTP(0x1106d2a40?, {0x1103d1190?, 0xc0001140f0?}, 0x10fffa876?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10fdc3a99?, {0x1103d1190, 0xc0001140f0}, 0xc00019c280)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000198140?}, {0x1103d1190?, 0xc0001140f0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00018c120, {0x1103d17f0, 0xc0000a7950})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/17 09:20:19 server.go:3679: http: panic serving 127.0.0.1:52740: template: login.html:34: unexpected EOF
+goroutine 21 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x110350fc0?, 0xc0001301c0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x1103d1190, 0xc0001142d0}, {0x0, 0x0}, {0xc000072aa8?, 0x72?, 0xc000072ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.login({0x1103d1190?, 0xc0001142d0?}, 0xc000072b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_auth.go:29 +0x87
+net/http.HandlerFunc.ServeHTTP(0x1106d2a40?, {0x1103d1190?, 0xc0001142d0?}, 0x10fffa876?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10fdc3a99?, {0x1103d1190, 0xc0001142d0}, 0xc00019c3c0)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000198480?}, {0x1103d1190?, 0xc0001142d0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc00018c1b0, {0x1103d17f0, 0xc0000a7950})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/17 09:20:24 server.go:3679: http: panic serving 127.0.0.1:52741: template: login.html:34: unexpected EOF
+goroutine 36 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x110350fc0?, 0xc000130360?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x1103d1190, 0xc0001145a0}, {0x0, 0x0}, {0xc000072aa8?, 0x72?, 0xc000072ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.login({0x1103d1190?, 0xc0001145a0?}, 0xc000072b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_auth.go:29 +0x87
+net/http.HandlerFunc.ServeHTTP(0x1106d2a40?, {0x1103d1190?, 0xc0001145a0?}, 0x10fffa876?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10fdc3a99?, {0x1103d1190, 0xc0001145a0}, 0xc00016c000)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000134380?}, {0x1103d1190?, 0xc0001145a0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc000112120, {0x1103d17f0, 0xc0000a7950})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/17 09:20:25 server.go:3679: http: panic serving 127.0.0.1:52742: template: login.html:34: unexpected EOF
+goroutine 38 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x110350fc0?, 0xc000130510?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x1103d1190, 0xc000114870}, {0x0, 0x0}, {0xc000072aa8?, 0x72?, 0xc000072ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.login({0x1103d1190?, 0xc000114870?}, 0xc000072b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_auth.go:29 +0x87
+net/http.HandlerFunc.ServeHTTP(0x1106d2a40?, {0x1103d1190?, 0xc000114870?}, 0x10fffa876?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10fdc3a99?, {0x1103d1190, 0xc000114870}, 0xc00016c140)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000134700?}, {0x1103d1190?, 0xc000114870?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc000112240, {0x1103d17f0, 0xc0000a7950})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/17 09:20:25 server.go:3679: http: panic serving 127.0.0.1:52743: template: login.html:34: unexpected EOF
+goroutine 39 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x110350fc0?, 0xc000024e60?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x1103d1190, 0xc0000ff0e0}, {0x0, 0x0}, {0xc000284aa8?, 0x72?, 0xc000284ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.login({0x1103d1190?, 0xc0000ff0e0?}, 0xc000284b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_auth.go:29 +0x87
+net/http.HandlerFunc.ServeHTTP(0x1106d2a40?, {0x1103d1190?, 0xc0000ff0e0?}, 0x10fffa876?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10fdc3a99?, {0x1103d1190, 0xc0000ff0e0}, 0xc00016c280)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000134780?}, {0x1103d1190?, 0xc0000ff0e0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc0001122d0, {0x1103d17f0, 0xc0000a7950})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/17 09:20:25 server.go:3679: http: panic serving 127.0.0.1:52744: template: login.html:34: unexpected EOF
+goroutine 50 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x110350fc0?, 0xc0001306a0?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x1103d1190, 0xc000114b40}, {0x0, 0x0}, {0xc000284aa8?, 0x72?, 0xc000284ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.login({0x1103d1190?, 0xc000114b40?}, 0xc000284b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_auth.go:29 +0x87
+net/http.HandlerFunc.ServeHTTP(0x1106d2a40?, {0x1103d1190?, 0xc000114b40?}, 0x10fffa876?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10fdc3a99?, {0x1103d1190, 0xc000114b40}, 0xc0000dc8c0)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc0000439c0?}, {0x1103d1190?, 0xc000114b40?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc0000ec900, {0x1103d17f0, 0xc0000a7950})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/17 09:20:30 server.go:3679: http: panic serving 127.0.0.1:52746: template: login.html:34: unexpected EOF
+goroutine 51 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1943 +0xd3
+panic({0x110350fc0?, 0xc000130830?})
+	/usr/local/go/src/runtime/panic.go:783 +0x132
+html/template.Must(...)
+	/usr/local/go/src/html/template/template.go:368
+todo/app/controllers.generateHTML({0x1103d1190, 0xc000114e10}, {0x0, 0x0}, {0xc000071aa8?, 0x72?, 0xc000071ad0?})
+	/Users/tasuku/go/src/todo/app/controllers/server.go:15 +0x2c5
+todo/app/controllers.login({0x1103d1190?, 0xc000114e10?}, 0xc000071b30?)
+	/Users/tasuku/go/src/todo/app/controllers/route_auth.go:29 +0x87
+net/http.HandlerFunc.ServeHTTP(0x1106d2a40?, {0x1103d1190?, 0xc000114e10?}, 0x10fffa876?)
+	/usr/local/go/src/net/http/server.go:2322 +0x29
+net/http.(*ServeMux).ServeHTTP(0x10fdc3a99?, {0x1103d1190, 0xc000114e10}, 0xc0000dca00)
+	/usr/local/go/src/net/http/server.go:2861 +0x1c7
+net/http.serverHandler.ServeHTTP({0xc000043a40?}, {0x1103d1190?, 0xc000114e10?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3340 +0x8e
+net/http.(*conn).serve(0xc0000ec990, {0x1103d17f0, 0xc0000a7950})
+	/usr/local/go/src/net/http/server.go:2109 +0x665
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3493 +0x485
+2025/12/17 21:42:32 route_auth.go:39: sql: no rows in result set
+2025/12/17 21:42:32 server.go:3679: http: superfluous response.WriteHeader call from todo/app/controllers.authenticate (route_auth.go:55)
+2025/12/17 21:43:31 route_auth.go:39: sql: no rows in result set
+2025/12/17 21:43:31 server.go:3679: http: superfluous response.WriteHeader call from todo/app/controllers.authenticate (route_auth.go:55)
+2025/12/17 21:44:17 route_auth.go:39: sql: no rows in result set
+2025/12/17 21:44:17 server.go:3679: http: superfluous response.WriteHeader call from todo/app/controllers.authenticate (route_auth.go:55)
+2025/12/18 00:36:04 route_auth.go:56: sql: no rows in result set
+2025/12/18 00:36:27 route_auth.go:56: sql: no rows in result set

@@ -1,0 +1,44 @@
+{{define "content" }}
+<div class="mt-5 mx-auto" style="max-width: 400px">
+  <h1 class="text-center">Signup</h1>
+
+  <form action="/signup" method="post" class="mt-4">
+    <div class="mb-3">
+      <input
+        type="text"
+        name="name"
+        class="form-control"
+        placeholder="お名前"
+        required
+        autofocus
+      />
+    </div>
+
+    <div class="mb-3">
+      <input
+        type="email"
+        name="email"
+        class="form-control"
+        placeholder="Email"
+        required
+      />
+    </div>
+
+    <div class="mb-3">
+      <input
+        type="password"
+        name="password"
+        class="form-control"
+        placeholder="パスワード"
+        required
+      />
+    </div>
+
+    <button class="btn btn-primary btn-block" type="submit">登録する</button>
+
+    <div class="text-center mt-3">
+      <a href="/login" class="small">Already have an account? Login</a>
+    </div>
+  </form>
+</div>
+{{end}}
